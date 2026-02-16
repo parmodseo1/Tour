@@ -1,0 +1,13 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/": "pages/index.js",
+  "/vehicles": "pages/vehicles.js",
+  "/contact": "pages/contact.js",
+  "/about": "pages/about.js",
+  "/payment": "pages/payment.js",
+  "/admin/bookings": "pages/admin/bookings.js",
+  "/api/booking": "pages/api/booking.js",
+  "/ride": "pages/ride.js"
+}
